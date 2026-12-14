@@ -129,12 +129,14 @@ Aplikasi ini terdiri dari **13 class** dan **2 interface**:
 
 ---
 
-## 📊 Diagram UML
+## Diagram UML
 
-Diagram class lengkap tersedia di:
+<details>
+<summary>📊 Klik untuk melihat Diagram UML</summary>
 
-CLASS_DIAGRAM.png
+![Diagram UML SIM-RJ](docs/CLASS_DIAGRAM.png)
 
+</details>
 
 Diagram mencakup seluruh relasi antar class (inheritance, association, aggregation, composition) serta penerapan interface.
 

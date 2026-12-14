@@ -143,7 +143,7 @@ Diagram mencakup seluruh relasi antar class (inheritance, association, aggregati
 
 ## 👤 Penulis
 
-**[Nama Kamu]**
+**M. Akmal Marsya Habiby**
 - NRP: 3125600040
 - Mata Kuliah: Praktikum Pemrograman Berbasis Objek
 - Program Studi: S.Tr. Teknik Informatika

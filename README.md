@@ -1,24 +1,25 @@
-#  SIM-RJ — Sistem Manajemen Rawat Jalan & Janji Temu Rumah Sakit
+# SIM-RJ — Sistem Manajemen Rawat Jalan & Janji Temu Rumah Sakit
 
 ![Java](https://img.shields.io/badge/Java-17%2B-orange?logo=openjdk)
 ![OOP](https://img.shields.io/badge/Paradigm-Object--Oriented-blue)
 ![Status](https://img.shields.io/badge/Status-Academic%20Project-yellow)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
+[![Tonton Video Demo](https://img.shields.io/badge/YouTube-Tonton%20Video%20Demo-red?logo=youtube)](https://youtu.be/3Y2WvD1bBtQ)
+
 Aplikasi simulasi pelayanan **rawat jalan** rumah sakit berbasis **Java** yang menerapkan konsep **Object-Oriented Programming (OOP)**. Proyek ini dibuat sebagai **Ujian Akhir Semester (UAS)** mata kuliah **Praktikum Pemrograman Berbasis Objek**.
 
 ---
 
+## Tentang Proyek
 
-##  Tentang Proyek
-
-**SIM-RJ** (Sistem Manajemen Rawat Jalan & Janji Temu Rumah Sakit) adalah aplikasi berbasis **console (CLI)** yang mensimulasikan alur pelayanan rawat jalan di rumah sakit — mulai dari pendaftaran pasien, pemilihan dokter, pembuatan janji temu, check-in, hingga pencatatan hasil kunjungan dan pembuatan laporan.
+**SIM-RJ** (Sistem Manajemen Rawat Jalan & Janji Temu Rumah Sakit) adalah aplikasi berbasis **console (CLI)** yang mensimulasikan alur pelayanan rawat jalan di rumah sakit, mulai dari pendaftaran pasien, pemilihan dokter, pembuatan janji temu, check-in, hingga pencatatan hasil kunjungan dan pembuatan laporan.
 
 Tujuan utama proyek ini adalah **menerapkan konsep OOP** (encapsulation, inheritance, abstract class, interface, polymorphism, relationship, collection, dan design pattern) dalam sebuah simulasi proses bisnis yang nyata dan mudah dipahami.
 
 ---
 
-##  Fitur Utama
+## Fitur Utama
 
 | No | Fitur | Deskripsi |
 |----|-------|-----------|
@@ -34,7 +35,7 @@ Tujuan utama proyek ini adalah **menerapkan konsep OOP** (encapsulation, inherit
 
 ---
 
-##  Konsep OOP yang Diterapkan
+## Konsep OOP yang Diterapkan
 
 ### 1. Encapsulation
 
@@ -104,7 +105,7 @@ Sistem notifikasi dapat diganti saat runtime tanpa mengubah logika bisnis utama.
 
 ---
 
-##  Struktur Class
+## Struktur Class
 
 Aplikasi ini terdiri dari **13 class** dan **2 interface**:
 
@@ -128,10 +129,9 @@ Aplikasi ini terdiri dari **13 class** dan **2 interface**:
 
 ---
 
-##  Diagram UML
+## 📊 Diagram UML
 
 Diagram class lengkap tersedia di:
-
 
 CLASS_DIAGRAM.png
 
@@ -140,8 +140,16 @@ Diagram mencakup seluruh relasi antar class (inheritance, association, aggregati
 
 ---
 
+## Video Demo
 
-## 👤 Penulis
+Demonstrasi lengkap aplikasi SIM-RJ — mulai dari penjelasan konsep OOP hingga demo seluruh fitur — dapat dilihat di YouTube:
+
+[![Tonton Video Demo SIM-RJ](https://img.youtube.com/vi/3Y2WvD1bBtQ/maxresdefault.jpg)](https://youtu.be/3Y2WvD1bBtQ)
+
+🔗 **Link:** [https://youtu.be/3Y2WvD1bBtQ](https://youtu.be/3Y2WvD1bBtQ)
+
+
+## Penulis
 
 **M. Akmal Marsya Habiby**
 - NRP: 3125600040
@@ -149,4 +157,3 @@ Diagram mencakup seluruh relasi antar class (inheritance, association, aggregati
 - Program Studi: S.Tr. Teknik Informatika
 - Universitas: Politeknik Elektronika Negeri Surabaya
 
----

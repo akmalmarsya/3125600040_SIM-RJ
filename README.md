@@ -1,4 +1,4 @@
-# SIM-RJ — Sistem Manajemen Rawat Jalan & Janji Temu Rumah Sakit
+#  SIM-RJ — Sistem Manajemen Rawat Jalan & Janji Temu Rumah Sakit
 
 ![Java](https://img.shields.io/badge/Java-17%2B-orange?logo=openjdk)
 ![OOP](https://img.shields.io/badge/Paradigm-Object--Oriented-blue)
@@ -9,7 +9,8 @@ Aplikasi simulasi pelayanan **rawat jalan** rumah sakit berbasis **Java** yang m
 
 ---
 
-## Tentang Proyek
+
+##  Tentang Proyek
 
 **SIM-RJ** (Sistem Manajemen Rawat Jalan & Janji Temu Rumah Sakit) adalah aplikasi berbasis **console (CLI)** yang mensimulasikan alur pelayanan rawat jalan di rumah sakit — mulai dari pendaftaran pasien, pemilihan dokter, pembuatan janji temu, check-in, hingga pencatatan hasil kunjungan dan pembuatan laporan.
 
@@ -17,7 +18,7 @@ Tujuan utama proyek ini adalah **menerapkan konsep OOP** (encapsulation, inherit
 
 ---
 
-## Fitur Utama
+##  Fitur Utama
 
 | No | Fitur | Deskripsi |
 |----|-------|-----------|
@@ -33,9 +34,10 @@ Tujuan utama proyek ini adalah **menerapkan konsep OOP** (encapsulation, inherit
 
 ---
 
-## Konsep OOP yang Diterapkan
+##  Konsep OOP yang Diterapkan
 
-### 1. **Encapsulation**
+### 1. Encapsulation
+
 Atribut class dibuat `private`, diakses melalui getter/method publik.
 
 ```java
@@ -44,3 +46,107 @@ public abstract class Person {
     private String name;
     // getter, setter, method publik
 }
+```
+
+### 2. Inheritance
+
+`Patient`, `Doctor`, dan `RegistrationOfficer` mewarisi `Person`.
+
+```java
+public class Patient extends Person { ... }
+public class Doctor extends Person implements Schedulable { ... }
+public class RegistrationOfficer extends Person { ... }
+```
+
+### 3. Abstract Class
+
+`Person` adalah abstract class dengan method `getRole()` yang wajib diimplementasikan turunannya.
+
+```java
+public abstract class Person {
+    public abstract String getRole();
+}
+```
+
+### 4. Interface
+
+- `Schedulable` → diterapkan oleh `Doctor` untuk cek ketersediaan jadwal.
+- `Notifiable` → diterapkan oleh `ConsoleNotifier` & `EmailNotifier`.
+
+```java
+public interface Notifiable {
+    void notify(String message);
+}
+```
+
+### 5. Polymorphism
+
+Variabel bertipe `Notifiable` dapat menampung objek `ConsoleNotifier` maupun `EmailNotifier`.
+
+```java
+Notifiable notifier = new EmailNotifier();
+notifier.notify("Janji temu berhasil dibuat");
+```
+
+### 6. Relationship
+
+- **Association** → `Appointment` ↔ `Patient`, `Doctor`, `DoctorSchedule`
+- **Aggregation** → `Clinic` ◇— `Doctor`
+- **Composition** → `Appointment` ◆— `QueueTicket`
+
+### 7. Collection
+
+Menggunakan `ArrayList` untuk menyimpan data pasien, dokter, poli, janji temu, dan kunjungan.
+
+### 8. Design Pattern: Strategy
+
+Sistem notifikasi dapat diganti saat runtime tanpa mengubah logika bisnis utama.
+
+---
+
+##  Struktur Class
+
+Aplikasi ini terdiri dari **13 class** dan **2 interface**:
+
+| No | Nama | Tipe | Tanggung Jawab |
+|----|------|------|----------------|
+| 1 | `Person` | Abstract Class | Induk dari Patient, Doctor, RegistrationOfficer |
+| 2 | `Patient` | Class | Data pasien & rekam medis |
+| 3 | `Doctor` | Class | Data dokter & jadwal praktik |
+| 4 | `RegistrationOfficer` | Class | Data petugas pendaftaran |
+| 5 | `Clinic` | Class | Data poli & daftar dokter |
+| 6 | `DoctorSchedule` | Class | Tanggal, jam, kuota praktik |
+| 7 | `Appointment` | Class | Data janji temu |
+| 8 | `QueueTicket` | Class | Nomor antrean |
+| 9 | `OutpatientVisit` | Class | Catatan kunjungan pasien |
+| 10 | `HospitalService` | Class | Logika bisnis utama |
+| 11 | `HospitalApp` | Class | Entry point & menu interaktif |
+| 12 | `ConsoleNotifier` | Class | Notifikasi via console |
+| 13 | `EmailNotifier` | Class | Simulasi notifikasi email |
+| 14 | `Schedulable` | Interface | Kontrak pengecekan jadwal |
+| 15 | `Notifiable` | Interface | Kontrak pengiriman notifikasi |
+
+---
+
+##  Diagram UML
+
+Diagram class lengkap tersedia di:
+
+
+CLASS_DIAGRAM.png
+
+
+Diagram mencakup seluruh relasi antar class (inheritance, association, aggregation, composition) serta penerapan interface.
+
+---
+
+
+## 👤 Penulis
+
+**[Nama Kamu]**
+- NRP: 3125600040
+- Mata Kuliah: Praktikum Pemrograman Berbasis Objek
+- Program Studi: S.Tr. Teknik Informatika
+- Universitas: Politeknik Elektronika Negeri Surabaya
+
+---

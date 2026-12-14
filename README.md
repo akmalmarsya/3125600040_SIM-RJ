@@ -9,24 +9,6 @@ Aplikasi simulasi pelayanan **rawat jalan** rumah sakit berbasis **Java** yang m
 
 ---
 
-## Daftar Isi
-
-- [Tentang Proyek](#-tentang-proyek)
-- [Fitur Utama](#-fitur-utama)
-- [Konsep OOP yang Diterapkan](#-konsep-oop-yang-diterapkan)
-- [Struktur Class](#-struktur-class)
-- [Diagram UML](#-diagram-uml)
-- [Prasyarat](#-prasyarat)
-- [Cara Menjalankan](#-cara-menjalankan)
-- [Panduan Demonstrasi](#-panduan-demonstrasi)
-- [Pengujian](#-pengujian)
-- [Keterbatasan](#-keterbatasan)
-- [Struktur Direktori](#-struktur-direktori)
-- [Lisensi](#-lisensi)
-- [Penulis](#-penulis)
-
----
-
 ## Tentang Proyek
 
 **SIM-RJ** (Sistem Manajemen Rawat Jalan & Janji Temu Rumah Sakit) adalah aplikasi berbasis **console (CLI)** yang mensimulasikan alur pelayanan rawat jalan di rumah sakit — mulai dari pendaftaran pasien, pemilihan dokter, pembuatan janji temu, check-in, hingga pencatatan hasil kunjungan dan pembuatan laporan.
